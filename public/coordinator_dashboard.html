@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coordinator Dashboard - Club Hub</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="coordinator-dashboard">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">College Club Hub</a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="/">Home</a>
+        <a href="/clubs.html">Clubs</a>
+        <a href="/events.html">Events</a>
+        <a href="/coordinator_dashboard.html">Dashboard</a>
+      </nav>
+      <div class="nav-actions" id="authButtons"></div>
+    </div>
+  </header>
+
+  <main class="container dashboard-page">
+    <section class="section dashboard-summary" id="coordinatorSummary"></section>
+
+    <section class="section card-panel">
+      <div class="section-heading">
+        <h2>Clubs managed</h2>
+      </div>
+      <div class="grid-list" id="managedClubs"></div>
+    </section>
+
+    <section class="section two-column-panel">
+      <div class="panel-block">
+        <div class="section-heading">
+          <h2>Pending join requests</h2>
+        </div>
+        <div id="pendingRequests"></div>
+      </div>
+      <div class="panel-block">
+        <div class="section-heading">
+          <h2>Upcoming events</h2>
+        </div>
+        <div id="coordinatorEvents"></div>
+      </div>
+    </section>
+
+    <section class="section card-panel">
+      <div class="section-heading">
+        <h2>Quick actions</h2>
+      </div>
+      <div class="content-grid">
+        <div class="card">
+          <h3>Create club</h3>
+          <form id="createClubForm">
+            <input type="text" name="clubName" placeholder="Club name" required />
+            <input type="text" name="category" placeholder="Category" required />
+            <textarea name="description" placeholder="Description" rows="3" required></textarea>
+            <button class="button button-primary" type="submit">Create club</button>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Create event</h3>
+          <form id="createEventForm">
+            <input type="text" name="title" placeholder="Event title" required />
+            <input type="date" name="date" required />
+            <input type="time" name="time" required />
+            <input type="text" name="venue" placeholder="Venue" required />
+            <input type="date" name="registrationDeadline" required />
+            <input type="text" name="clubId" placeholder="Club ID" required />
+            <textarea name="description" placeholder="Description" rows="3" required></textarea>
+            <button class="button button-primary" type="submit">Create event</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Coordinator portal for managing clubs, events, and attendance.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/page.js"></script>
+</body>
+</html>

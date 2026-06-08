@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Club Management System</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">College Club Hub</a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/clubs.html">Clubs</a>
+        <a href="/events.html">Events</a>
+      </nav>
+      <div class="nav-actions" id="authButtons">
+        <a class="button button-secondary" href="/login.html">Login</a>
+        <a class="button button-primary" href="/register.html">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <span class="eyebrow">Student Life · Club Success</span>
+        <h1>Build clubs, manage events, and share projects in one campus portal.</h1>
+        <p>College Club Management System helps students and coordinators organize clubs, events, announcements, attendance, reports, galleries, and showcases smoothly.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="/register.html">Join the Platform</a>
+          <a class="button button-secondary" href="/clubs.html">Explore Clubs</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="summary-grid" id="homeStats">
+          <article class="stat-card">
+            <span class="stat-number" id="totalClubs">0</span>
+            <p>Total Clubs</p>
+          </article>
+          <article class="stat-card">
+            <span class="stat-number" id="totalEvents">0</span>
+            <p>Total Events</p>
+          </article>
+          <article class="stat-card">
+            <span class="stat-number" id="totalAnnouncements">0</span>
+            <p>Announcements</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container overview-section">
+      <div class="section-heading">
+        <h2>Why this platform?</h2>
+        <p>Modern, clean, and professional for college teams to manage club activities and share student projects.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Clubs & Members</h3>
+          <p>Discover campus clubs, track member requests, and manage coordinator tasks in one place.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Events & Attendance</h3>
+          <p>Create events, register students, mark attendance, and keep every session organized.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Reports & Gallery</h3>
+          <p>Share event reports, upload galleries, and keep a polished record of club achievements.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Project Showcase</h3>
+          <p>Students can share project highlights, skills, challenges, links, and images.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container cards-section">
+      <div class="section-heading">
+        <h2>Latest announcements</h2>
+      </div>
+      <div class="grid-list" id="homeAnnouncements"></div>
+    </section>
+
+    <section class="section container cards-section">
+      <div class="section-heading">
+        <h2>Featured clubs</h2>
+      </div>
+      <div class="grid-list" id="featuredClubs"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>College Club Management System • Responsive campus portal for student organizations.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/page.js"></script>
+</body>
+</html>
